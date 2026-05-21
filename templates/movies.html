@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            Movies Data
+        </title>
+    </head>
+
+    <body>
+        <h1>Movies Data</h1>
+
+        <table border="2">
+            <tr>
+                <th>Movie ID</th>
+                <th>Title</th>
+                <th>Release Year</th>
+                <th>Genre</th>
+                <th>Director</th>
+                <th>Studio</th>
+                <th>Duration(mins)</th>
+                <th>Content Rating</th>
+                <th>Budget ($ Millions)</th>
+                <th>Box Office($ Millions)</th>
+                <th>IMDb Rating</th>
+                <th>Rotten Tomatoes(%)</th>
+            </tr>
+            {% for row in data%}
+            <tr>
+                <td>{{row["Movie ID"]}}</td>
+                <td>{{row["Title"]}}</td>
+                <td>{{row["Release Year"]}}</td>
+                <td>{{row["Genre"]}}</td>
+                <td>{{row["Director"]}}</td>
+                <td>{{row["Studio"]}}</td>
+                <td>{{row["Duration (mins)"]}}</td>
+                <td>{{row["Content Rating"]}}</td>
+                <td>{{row["Budget ($ Millions)"]}}</td>
+                <td>{{row["Box Office ($ Millions)"]}}</td>
+                <td>{{row["IMDb Rating"]}}</td>
+                <td>{{row["Rotten Tomatoes (%)"]}}</td>
+            </tr>
+            {%endfor%}
+        </table>
+
+    </body>
+</html>

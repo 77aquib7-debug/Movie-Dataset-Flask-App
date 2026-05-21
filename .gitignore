@@ -1,0 +1,25 @@
+# Virtual Environment
+venv/
+
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# VS Code Settings
+.vscode/
+
+# Environment Variables
+.env
+
+# Flask Cache
+instance/
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# System Files
+.DS_Store
+Thumbs.db
+
+# Matplotlib Cache
+.matplotlib/

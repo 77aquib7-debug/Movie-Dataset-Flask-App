@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Movie Data</title>
+    </head>
+    <body>
+        <h1>Movies Data</h1>
+        <a href="/movies">See All Movie Dataset</a>
+        <br><br>
+        <form action="/search" method="GET">
+            <input type="radio" id="movieID" name="searchType" value="id">
+            <label for="movieID">Movie ID</label>
+
+            <input type="radio" id="movieName" name="searchType" value="name">
+            <label for="movieName">Movie Name</label>
+            <br><br>
+            <label for="movieinputs">Enter Value:</label>
+            <input type="text" id="movieinput" name="movieinput">
+            <input type="submit" value="SUBMIT">
+        </form>
+
+        <a href="/summ">Summary</a>
+
+
+    </body>
+</html>
